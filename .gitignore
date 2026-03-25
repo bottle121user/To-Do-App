@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+.env
+.idea/
+.vscode/
+.gemini/
+.agents/
+.agent/
+_agents/
+_agent/
+brain/
+tmp/
